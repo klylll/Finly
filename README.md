@@ -102,26 +102,25 @@ app/src/main/java/com/example/finly/
 ## 📱 页面展示
 
 ### 首页
-![首页](screenshots/home.png)
+![alt text](home.png)
 - 搜索栏、分类导航、轮播图、视频双列网格
 
 ### AI 电影分析
-![电影分析](screenshots/movie-analysis.png)
+![alt text](detail.png)
 - 输入关键词，AI 生成专业影片分析报告
 
 ### 搜索页
-![搜索页](screenshots/search.png)
+![alt text](other.png)
 - 搜索历史、热门搜索、搜索结果
 
 ### 视频详情
-![视频详情](screenshots/video-detail.png)
+![alt text](xiangqing.png)
 - 播放区域、视频信息、评论、相关推荐
 
 ### 个人中心
-![个人中心](screenshots/profile.png)
+![alt text](gerenzhongxin.png)
 - 用户信息、功能入口、观看历史
 
-> 截图请运行应用后自行截取，保存到 `screenshots/` 目录
 
 ## 🔑 核心功能说明
 
